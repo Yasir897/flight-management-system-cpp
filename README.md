@@ -22,4 +22,4 @@ g++ flight_management.cpp -o flight
 ---
 🎓 University project — Programming Fundamentals.
 
-<!-- updated: 2026-12-25 22:33:21 -->
+<!-- updated: 2026-12-25 22:36:44 -->
